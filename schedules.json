@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:34-08:00",
+ "generated": "2026-12-25T11:21-08:00",
  "gyms": [
   {
    "id": "doyle",
@@ -13,7 +13,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/doyle",
    "source_kind": "page",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "6": [
@@ -37,21 +37,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/nobelopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bad",
-      "a": "10:15",
-      "b": "13:30"
-     },
-     {
-      "s": "bb",
-      "a": "13:40",
-      "b": "15:45"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "pb",
@@ -494,26 +482,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/2025-03/standleygym.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "pb",
-      "a": "12:15",
-      "b": "14:15"
-     },
-     {
-      "s": "bb",
-      "a": "14:15",
-      "b": "15:45"
-     },
-     {
-      "s": "vb",
-      "a": "18:00",
-      "b": "20:45"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "pb",
@@ -638,7 +609,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/lajolla",
    "source_kind": "page",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "1": [
@@ -691,21 +662,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/carmelvalley",
    "source_kind": "calendar",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bad",
-      "a": "12:00",
-      "b": "14:45"
-     },
-     {
-      "s": "pb",
-      "a": "15:00",
-      "b": "18:15"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "pb",
@@ -851,9 +810,10 @@
     "2027-02-18": [],
     "2027-02-19": [],
     "2027-02-20": [],
-    "2027-02-21": []
+    "2027-02-21": [],
+    "2027-02-22": []
    },
-   "covered_until": "2027-02-22"
+   "covered_until": "2027-02-23"
   },
   {
    "id": "pacificbeach",
@@ -867,7 +827,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/sites/default/files/pacificbeachopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "1": [
@@ -923,7 +883,7 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/2024-07/northclairemontopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "stale",
    "days": {},
    "months": [
@@ -943,7 +903,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/sites/default/files/oceanairopenplaygym.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "2": [
@@ -1020,26 +980,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/2024-02/miramesaopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bad",
-      "a": "11:15",
-      "b": "13:30"
-     },
-     {
-      "s": "pb",
-      "a": "13:45",
-      "b": "15:45"
-     },
-     {
-      "s": "bb",
-      "a": "16:00",
-      "b": "17:00"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "pb",
@@ -1630,7 +1573,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/sites/default/files/hourglassopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "0": [
@@ -1720,16 +1663,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/2025-05/lindavistaopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "open",
-      "a": "10:00",
-      "b": "16:30"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "open",
@@ -1999,36 +1935,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/pacifichighlandsopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "pb",
-      "a": "09:00",
-      "b": "13:00"
-     },
-     {
-      "s": "vb",
-      "a": "13:15",
-      "b": "16:45"
-     },
-     {
-      "s": "vb",
-      "a": "13:15",
-      "b": "16:15"
-     },
-     {
-      "s": "bb",
-      "a": "16:15",
-      "b": "19:30"
-     },
-     {
-      "s": "bb",
-      "a": "18:00",
-      "b": "19:30"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "bad",
@@ -2144,16 +2053,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/serramesaopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bb",
-      "a": "13:15",
-      "b": "15:45"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "bb",
@@ -2250,7 +2152,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/sites/default/files/presidioopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "1": [
@@ -2327,16 +2229,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/alliedgardensopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bb",
-      "a": "12:00",
-      "b": "17:45"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "bb",
@@ -2453,16 +2348,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/blackmountainopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "vb",
-      "a": "18:45",
-      "b": "20:45"
-     }
-    ],
     "2026-12-18": [],
     "2026-12-19": [
      {
@@ -2531,16 +2419,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/munigymopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bb",
-      "a": "11:30",
-      "b": "16:15"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "bb",
@@ -2579,16 +2460,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/tierrasanta",
    "source_kind": "calendar",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "open",
-      "a": "12:00",
-      "b": "13:45"
-     }
-    ],
     "2026-12-18": [],
     "2026-12-19": [
      {
@@ -2706,9 +2580,10 @@
     "2027-02-18": [],
     "2027-02-19": [],
     "2027-02-20": [],
-    "2027-02-21": []
+    "2027-02-21": [],
+    "2027-02-22": []
    },
-   "covered_until": "2027-02-22"
+   "covered_until": "2027-02-23"
   },
   {
    "id": "scripps",
@@ -2722,21 +2597,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/scripps",
    "source_kind": "calendar",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "pb",
-      "a": "14:00",
-      "b": "16:45"
-     },
-     {
-      "s": "bb",
-      "a": "17:00",
-      "b": "19:45"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "bb",
@@ -3006,9 +2869,10 @@
     "2027-02-18": [],
     "2027-02-19": [],
     "2027-02-20": [],
-    "2027-02-21": []
+    "2027-02-21": [],
+    "2027-02-22": []
    },
-   "covered_until": "2027-02-22"
+   "covered_until": "2027-02-23"
   },
   {
    "id": "goldenhill",
@@ -3022,7 +2886,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/sites/default/files/2024-04/goldenhillopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "0": [
@@ -3088,7 +2952,7 @@
    "kind": "none",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/midcity",
    "source_kind": "page",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok"
   },
   {
@@ -3103,21 +2967,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/carmelsabre",
    "source_kind": "calendar",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "bb",
-      "a": "14:00",
-      "b": "15:00"
-     },
-     {
-      "s": "pb",
-      "a": "15:00",
-      "b": "16:55"
-     }
-    ],
     "2026-12-18": [
      {
       "s": "pb",
@@ -3430,9 +3282,10 @@
     "2027-02-18": [],
     "2027-02-19": [],
     "2027-02-20": [],
-    "2027-02-21": []
+    "2027-02-21": [],
+    "2027-02-22": []
    },
-   "covered_until": "2027-02-22"
+   "covered_until": "2027-02-23"
   },
   {
    "id": "encanto",
@@ -3446,7 +3299,7 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/sites/default/files/encantoopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "stale",
    "days": {},
    "months": [
@@ -3466,7 +3319,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/sites/default/files/2024-05/mlkopenplay.pdf",
    "source_kind": "pdf",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "0": [
@@ -3532,22 +3385,9 @@
    "kind": "dated",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/rancho",
    "source_kind": "calendar",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "days": {
-    "2026-12-17": [
-     {
-      "s": "pb",
-      "a": "10:00",
-      "b": "12:00"
-     },
-     {
-      "s": "bb",
-      "a": "12:00",
-      "b": "14:30",
-      "l": "Adult"
-     }
-    ],
     "2026-12-18": [],
     "2026-12-19": [],
     "2026-12-20": [],
@@ -3847,9 +3687,10 @@
      }
     ],
     "2027-02-20": [],
-    "2027-02-21": []
+    "2027-02-21": [],
+    "2027-02-22": []
    },
-   "covered_until": "2027-02-22"
+   "covered_until": "2027-02-23"
   },
   {
    "id": "southbay",
@@ -3863,7 +3704,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/southbay",
    "source_kind": "page",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "0": [
@@ -3939,7 +3780,7 @@
    "kind": "weekly",
    "source": "https://www.sandiego.gov/park-and-recreation/centers/recctr/montgomery",
    "source_kind": "page",
-   "checked": "2026-12-24T11:34-08:00",
+   "checked": "2026-12-25T11:21-08:00",
    "status": "ok",
    "week": {
     "0": [
